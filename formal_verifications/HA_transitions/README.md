@@ -2,7 +2,8 @@
 
 This folder contains the Lean 4 formalization of the theoretical results in Abdoulaye Ndiaye,
 "Debt Overhang and Liquidity: Equilibrium Transitions in Heterogeneous-Agent Economies"
-([paper](https://github.com/abdouecon/research/blob/gh-pages/papers/HA_transitions.pdf)).
+([paper](https://www.abdoulayendiaye.com/research/papers/HA_transitions.pdf)).
+The Lean source code is on [GitHub](https://github.com/abdouecon/research/tree/gh-pages/formal_verifications/HA_transitions).
 
 The notes below refer to the paper through its working drafts (`existence_v13`, `existence_v14`).
 The numbering of results in those drafts is the numbering of the posted paper, and Section 5.3 and
